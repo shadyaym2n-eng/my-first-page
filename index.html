@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شادي ايمن</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #111827;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      background-color: #ffffff;
+      padding-bottom: 40px;
+    }
+
+    /* صورة الغلاف */
+    .cover {
+      width: 100%;
+      height: 220px;
+      background-color: #e5e7eb;
+      background-image: url("IMG_0140_Original.jpeg");
+      background-size: cover;
+      background-position: center;
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
+    }
+
+    /* قسم الصورة الشخصية والاسم ورقم التعريف */
+    .profile-header {
+      display: flex;
+      align-items: flex-end;
+      gap: 16px;
+      padding: 0 24px;
+      margin-top: -55px;
+      flex-wrap: wrap;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 5px solid #ffffff;
+      object-fit: cover;
+      background-color: #d1d5db;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      flex-shrink: 0;
+    }
+
+    .user-info {
+      padding-bottom: 8px;
+    }
+
+    .user-name-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .user-name {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .user-id {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #4b5563;
+      background-color: #f3f4f6;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #e5e7eb;
+      direction: ltr;
+    }
+
+    /* قسم الروابط */
+    .links-section {
+      margin-top: 32px;
+      padding: 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #111827;
+      background-color: #f9fafb;
+      border: 1px solid #e5e7eb;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .link-btn:hover {
+      background-color: #f3f4f6;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 480px) {
+      .cover {
+        height: 170px;
+      }
+      .avatar {
+        width: 100px;
+        height: 100px;
+      }
+      .profile-header {
+        margin-top: -45px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- صورة الغلاف -->
+    <div class="cover"></div>
+
+    <!-- الصورة الشخصية + الاسم + رقم التعريف -->
+    <div class="profile-header">
+      <img src="IMG_7389_Original.jpeg" alt="الصورة الشخصية" class="avatar" />
+      <div class="user-info">
+        <div class="user-name-row">
+          <h1 class="user-name">شادي ايمن</h1>
+          <span class="user-id">+201023310355</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- روابط السوشيال ميديا -->
+    <div class="links-section">
+      <a href="https://www.facebook.com/share/1A1Ffj2YQa/?mibextid=wwXIfr" target="_blank" class="link-btn">Facebook</a>
+      <a href="https://www.instagram.com/shadyaym2n?bqrl=eWR6czg4bXlyajl4&utm_source=qr" target="_blank" class="link-btn">Instagram</a>
+      <a href="https://wa.me/201023310355" target="_blank" class="link-btn">WhatsApp</a>
+    </div>
+  </div>
+
+</body>
+</html>
